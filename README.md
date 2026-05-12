@@ -1,6 +1,6 @@
 # 🎄 Advent of Code 2025 - Solutions
 
-Welcome to my Advent of Code 2025 repository! This is where I tackle the daily coding challenges from [Advent of Code](https://adventofcode.com/) — a series of small programming puzzles released daily from December 1st through the 25th.
+Welcome to my Advent of Code 2025 repository! This is where I tackle the daily coding challenges from [Advent of Code](https://adventofcode.com/) — a special event featuring 12 programming puzzles to solve.
 
 ## What is Advent of Code?
 
@@ -14,7 +14,7 @@ Solutions are organized by day:
 Day 1/
 Day 2/
 ...
-Day 25/
+Day 12/
 ```
 
 Each day folder contains the solution(s) to that day's puzzle. Most solutions are written in **JavaScript**.
@@ -36,7 +36,8 @@ node Day\ 1/secretEntrance.js
 ## 📝 Progress
 
 - [x] Day 1: Debugging the Secret Entrance
-- [ ] Day 2 - Day 25: Coming Soon!
+- [x] Day 2: Invalid ID Verification
+- [ ] Day 3 - Day 12: Coming Soon!
 
 ---
 
